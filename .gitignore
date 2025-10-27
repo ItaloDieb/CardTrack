@@ -1,0 +1,13 @@
+# Ignorar arquivos de banco de dados
+*.db
+*.sqlite
+*.sqlite3
+
+# Ignorar arquivos CSV grandes (assumindo que estão em 'data')
+sprint_solid_crud/data/*.csv
+sprint_solid_crud/data/*.xlsx
+
+# Você pode ser mais específico se quiser:
+# /sprint_solid_crud/data/T_COMPRA.csv
+# /sprint_solid_crud/data/T_CARTAO.csv
+# /sprint_solid_crud/users.db
